@@ -199,3 +199,5 @@ api-collection/.timeline/
 
 # noodle per-user UI state
 .noodle/
+graphify-out/
+.claude/settings.local.json
